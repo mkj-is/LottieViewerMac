@@ -24,8 +24,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/rive-app/rive-ios",
       "state" : {
-        "revision" : "504153fc55c848c01bab2c40499c62834e6714d0",
-        "version" : "6.30.1"
+        "revision" : "1cc05ff11cf9a7d1cf25a3987b40225769f98e66",
+        "version" : "6.31.0"
       }
     }
   ],
