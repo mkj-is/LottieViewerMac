@@ -6,8 +6,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/LottieFiles/dotlottie-ios",
       "state" : {
-        "revision" : "7f2f4ad577202a417cd84f5e956b9ce3f0a8f182",
-        "version" : "0.18.0"
+        "revision" : "fe192ff62394cc57a703809b115c44b5c011cef9",
+        "version" : "0.19.0"
       }
     },
     {
